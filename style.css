@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #fdecec;
+    color: #222;
+}
+
+header {
+    background-color: #111;
+    padding: 15px 0;
+}
+
+header .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: larger;
+    font-weight: 600;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.Hire-btn {
+    background-color: #ff4d4d;
+    color: #fff;
+    text-decoration: none;
+    padding: 4px 13px;
+    border-radius: 3px;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    max-width: 1200px;
+    margin: 90px auto;
+    flex-wrap: wrap;
+}
+
+.main {
+    flex: 1;
+    min-width: 300px;
+}
+
+.greet {
+    color: #777;
+}
+
+.main h1 {
+    color: #ff4d4d;
+    margin-top: 20px;
+    font-size: x-large;
+}
+
+.main h2 {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    font-weight: 1000;
+
+}
+
+.main .mol {
+    margin-top: 20px;
+    color: #555;
+    margin-bottom: 25px;
+    text-align: justify;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+
+}
+
+.bit1 {
+    background-color: #ff4d4d;
+    color: white;
+    text-decoration: none;
+    padding: 10px 10px;
+    border-radius: 3px;
+}
+
+.bit2 {
+    border: 2px solid #ff4d4d;
+    text-decoration: none;
+    color: #ff4d4d;
+    padding: 10px 10px;
+    border-radius: 3px;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.links span {
+    font-weight: 500;
+    color: #333;
+}
+
+.links i {
+    color: #111;
+}
+
+.imeage {
+    position: relative;
+    width: 40%;
+    text-align: center;
+
+}
+
+.circle {
+    background-color: #ff4d4d;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    margin: 0 auto;
+    position: relative;
+    z-index: 0;
+}
+
+.imeage img {
+    width: 250px;
+    position: absolute;
+    top: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 10px;
+    z-index: 1;
+}
